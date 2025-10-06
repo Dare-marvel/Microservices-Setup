@@ -111,7 +111,7 @@ Troubleshooting
   - File > Invalidate Caches / Restart if the error persists
 - Make sure IntelliJ Project SDK and Language Level are Java 17 for all modules:
   - File > Project Structure > Project SDK (17)
-  - Modules > select each module > Language level: 17
+  - Modules > select each module > Language level: 11
 - If services aren’t discovered:
   - Confirm Eureka dashboard at http://localhost:8761 shows all instances
   - Start order-service and product-service after the registry is up
@@ -120,3 +120,4 @@ Troubleshooting
 Notes
 - This is intentionally minimal, using in-memory data and no persistence.
 - Extend with config server, resilience (Resilience4j), observability (Micrometer), etc., as needed.
+
